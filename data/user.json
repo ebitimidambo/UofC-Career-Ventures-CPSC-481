@@ -67,6 +67,64 @@
         "job-06",
         "job-09"
       ]
+    },
+    {
+      "id": "user-mark",
+      "name": "Mark Grayson",
+      "firstName": "Mark",
+      "lastName": "Grayson",
+      "username": "mark.grayson",
+      "password": "demo789",
+      "email": "mark.grayson@example.com",
+      "program": "Software Engineering",
+      "year": 4,
+      "careerInterests": [
+        "Software Engineering",
+        "Web Development",
+        "Backend Development"
+      ],
+      "preferredJobTypes": ["Internship"],
+      "skills": ["JavaScript", "Git", "Python", "SQL"],
+      "education": [
+        {
+          "id": "education-mark-01",
+          "school": "University of Calgary",
+          "areaOfStudy": "Software Engineering",
+          "degree": "Bachelor of Science in Engineering",
+          "startDate": "2023-09",
+          "endDate": "",
+          "current": true
+        }
+      ],
+      "workExperience": [
+        {
+          "id": "experience-mark-01",
+          "company": "Foothills Digital",
+          "jobTitle": "Software Developer Intern",
+          "description": "Worked on a web dashboard, fixed bugs, and used Git to collaborate with the development team.",
+          "startDate": "2026-09",
+          "endDate": "",
+          "current": true
+        }
+      ],
+      "profileDocuments": {
+        "resume": {
+          "id": "document-mark-resume",
+          "fileName": "Mark_Grayson_Resume.pdf",
+          "mimeType": "application/pdf",
+          "size": 86400,
+          "updatedAt": "2026-12-05T18:00:00.000Z"
+        },
+        "attachments": []
+      },
+      "stats": {
+        "upcomingDeadlines": 1,
+        "inProgressApplications": 0,
+        "recentlyApplied": 0,
+        "profileViews": 0
+      },
+      "savedJobIds": ["job-12"],
+      "applications": []
     }
   ]
 }
